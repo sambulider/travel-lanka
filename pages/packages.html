@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Packages | Travel Lanka</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="../index.html"><span>Travel</span>Lanka</a>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="places.html">Places</a>
+        <a href="hotels.html">Hotels</a>
+        <a href="transport.html">Transport</a>
+        <a href="packages.html">Packages</a>
+        <a href="trip-guides.html">Trip Guides</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <a href="contact.html" class="btn btn-outline">Book Now</a>
+        <button class="menu-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Customize</p>
+          <h2>Build Your Travel Package</h2>
+        </div>
+      </div>
+      <div class="grid-2">
+        <form class="card" style="padding: 24px;" data-package-form>
+          <label>
+            Destination
+            <select name="destination">
+              <option>Sigiriya</option>
+              <option>Ella</option>
+              <option>Mirissa</option>
+            </select>
+          </label>
+          <label>
+            Hotel
+            <select name="hotel">
+              <option>Grand Colombo</option>
+              <option>Ocean Breeze Resort</option>
+              <option>Hill Country Retreat</option>
+            </select>
+          </label>
+          <label>
+            Transport
+            <select name="transport">
+              <option>Car</option>
+              <option>Van</option>
+              <option>Luxury Vehicle</option>
+            </select>
+          </label>
+          <label>
+            Travel Duration (days)
+            <input type="number" name="duration" value="5" min="1" />
+          </label>
+          <label>
+            Preferred Guide Language
+            <select name="language">
+              <option>English</option>
+              <option>Arabic</option>
+              <option>Chinese</option>
+            </select>
+          </label>
+          <label>
+            Guide Gender
+            <select name="gender">
+              <option>Any</option>
+              <option>Male</option>
+              <option>Female</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" type="submit">Create Package</button>
+        </form>
+
+        <aside class="card" style="padding: 24px;">
+          <h3>Trip Summary</h3>
+          <p><strong>Destination:</strong> <span data-summary="destination"></span></p>
+          <p><strong>Hotel:</strong> <span data-summary="hotel"></span></p>
+          <p><strong>Transport:</strong> <span data-summary="transport"></span></p>
+          <p><strong>Duration:</strong> <span data-summary="duration"></span></p>
+          <p><strong>Guide Language:</strong> <span data-summary="language"></span></p>
+          <p><strong>Guide Gender:</strong> <span data-summary="gender"></span></p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div>
+        <h3>Travel Lanka</h3>
+        <p>Plan your dream trip across Sri Lanka.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
